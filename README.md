@@ -29,9 +29,9 @@ There are a couple of requirements needed in order to make this Linux Ricing exa
   - Customize Clock on Lockscreen (Self explanatory)
 
 **3. GTK Theme and Conky Theme:**
-  - Graphite GTK Theme => https://github.com/vinceliuice/Graphite-gtk-theme
-  - Icon Theme => https://github.com/SethStormR/GreyStone
-  - Rastaban Conky Theme => https://www.gnome-look.org/p/1835282
+  - [Graphite GTK Theme ](https://github.com/vinceliuice/Graphite-gtk-theme)=> https://github.com/vinceliuice/Graphite-gtk-theme
+  - [Icon Theme](https://codeberg.org/StormRosenaa/GreyStone) => https://codeberg.org/StormRosenaa/GreyStone
+  - [Rastaban Conky Theme](https://www.gnome-look.org/p/1835282) => https://www.gnome-look.org/p/1835282
 
 ---
 
@@ -69,7 +69,7 @@ Or simply using application search bar (Window/Super button) to find it:
 After opening the software, head to "Browse" section to search for the required Extensions (as listed above)
 <img width="775" height="475" alt="image" src="https://github.com/user-attachments/assets/688fdc27-c3c6-4cbc-b9c3-74e47ef75ee2" />
 
-Don't forget to enable the extensions after you've installed them!
+Don't forget to enable the extensions after you've installed them! Configure them through the manager to your needs!
 <img width="725" height="464" alt="image" src="https://github.com/user-attachments/assets/768383bf-5bdd-404c-a212-86b7280894ee" />
 
 **3. Installing and Applying GTK Theme**
@@ -141,6 +141,7 @@ Or again, you can find it through your own application search bar (Window/Super 
 <img width="1125" height="467" alt="image" src="https://github.com/user-attachments/assets/4f361bb7-a663-481f-8311-d3511d06527d" />
 
 Then head to appearance section, choose and then apply the theme:
-<img width="997" height="658" alt="image" src="https://github.com/user-attachments/assets/600f5e56-f5ea-4662-a1a4-8f1bb34fd39f" />
+<img width="965" height="565" alt="image" src="https://github.com/user-attachments/assets/202db538-2f16-43de-95e5-611e519596f9" />
+
 
 **4. Installing and Applying Icon Theme**
