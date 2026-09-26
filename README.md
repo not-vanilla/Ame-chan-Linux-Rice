@@ -50,6 +50,7 @@ Arch Linux:
 ```sudo pacman -Syu --needed gnome-tweaks extension-manager gnome-shell-extensions```
 
 **2. Installing Extensions**
+
 Open the Extensions Manager and head to "Browse" section to search for the required Extensions (as listed above)
 <img width="775" height="475" alt="image" src="https://github.com/user-attachments/assets/688fdc27-c3c6-4cbc-b9c3-74e47ef75ee2" />
 
