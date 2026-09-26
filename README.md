@@ -29,9 +29,9 @@ There are a couple of requirements needed in order to make this Linux Ricing exa
   - Customize Clock on Lockscreen (Self explanatory)
 
 **3. GTK Theme and Conky Theme:**
-  - [Graphite GTK Theme ](https://github.com/vinceliuice/Graphite-gtk-theme)=> https://github.com/vinceliuice/Graphite-gtk-theme
-  - [Icon Theme](https://codeberg.org/StormRosenaa/GreyStone) => https://codeberg.org/StormRosenaa/GreyStone
-  - [Rastaban Conky Theme](https://www.gnome-look.org/p/1835282) => https://www.gnome-look.org/p/1835282
+  - [Graphite GTK Theme ](https://github.com/vinceliuice/Graphite-gtk-theme)
+  - [Greystone Icon Theme](https://codeberg.org/StormRosenaa/GreyStone)
+  - [Rastaban Conky Theme](https://www.gnome-look.org/p/1835282)
 
 ---
 
@@ -145,3 +145,10 @@ Then head to appearance section, choose and then apply the theme:
 
 
 **4. Installing and Applying Icon Theme**
+
+Head over to the [GreyStone repository](https://codeberg.org/StormRosenaa/GreyStone) and install the tar.gz (you can choose either circle or classic)
+
+Extract the tar.gz file on your file manager and copy the folder to move into ```~/.local/share/icons/``` and then open GNOME Tweaks to apply:
+<img width="673" height="397" alt="image" src="https://github.com/user-attachments/assets/7e521762-9a48-4d40-ab51-a401e97828a4" />
+<img width="961" height="616" alt="image" src="https://github.com/user-attachments/assets/2379fc50-2bcf-4981-92d8-1cef089c936f" />
+
