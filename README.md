@@ -36,6 +36,7 @@ There are a couple of requirements needed in order to make this Linux Ricing exa
 
 # Steps:
 **1. Install Prerequisites**
+
 Debian / Ubuntu / Mint:
 
 ```sudo apt update && sudo apt install gnome-tweaks gnome-shell-extension-manager gnome-shell-extensions conky fastfetch```
