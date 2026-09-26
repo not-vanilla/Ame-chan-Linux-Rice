@@ -40,15 +40,22 @@ There are a couple of requirements needed in order to make this Linux Ricing exa
 
 Debian / Ubuntu / Mint:
 
-```sudo apt update && sudo apt install gnome-tweaks gnome-shell-extension-manager gnome-shell-extensions conky fastfetch sassc gnome-themes-extra gtk2-engines-murrine git```
+```
+sudo apt update
+sudo apt install gnome-tweaks gnome-shell-extension-manager gnome-shell-extensions conky fastfetch sassc gnome-themes-extra gtk2-engines-murrine git
+```
 
 Fedora / Red Hat:
 
-```sudo dnf install gnome-tweaks extension-manager gnome-shell-extensions conky fastfetch sassc gnome-themes-extra gtk-murrine-engine git```
+```
+sudo dnf install gnome-tweaks extension-manager gnome-shell-extensions conky fastfetch sassc gnome-themes-extra gtk-murrine-engine git
+```
 
 Arch Linux:
 
-```sudo pacman -Syu --needed gnome-tweaks extension-manager gnome-shell-extensions sassc gnome-themes-extra gtk-engine-murrine git```
+```
+sudo pacman -Syu --needed gnome-tweaks extension-manager gnome-shell-extensions sassc gnome-themes-extra gtk-engine-murrine git
+```
 
 **2. Installing Extensions**
 
