@@ -126,3 +126,13 @@ Extract the tar.gz file on your file manager and copy the folder to move into ``
 
 <img width="961" height="616" alt="image" src="https://github.com/user-attachments/assets/2379fc50-2bcf-4981-92d8-1cef089c936f" />
 
+**5. Installing and Applying Conky Theme**
+
+First, find and install your desired conky theme on websites like [gnome-look](https://www.gnome-look.org/browse?cat=124&ord=latest) then extract the tar.gz/tar.xz file you've downloaded. Head over to files and move the extracted folder into ```~/.config/conky/``` and now you can use the theme right away! 
+
+In this setup, I am using the [Rastaban theme by CLOSEBOX73X](https://www.gnome-look.org/p/1835282) and to run it, you'll need to use the command ```conky -c ~/.config/conky/foldername/nameoffile.conf``` so you want to target the .conf file provided in that specific conky theme.
+
+To apply the theme this setup is using, you can just use the following command:
+```
+conky -c ~/.config/conky/Rastaban/Rastaban.conf
+```
