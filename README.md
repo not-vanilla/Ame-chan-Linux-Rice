@@ -64,7 +64,9 @@ sudo pacman -Syu --needed gnome-tweaks extension-manager gnome-shell-extensions 
 
 After installing gnome-extension and Extensions Manager, you can either open it using terminal:
 
-```extension-manager```
+```
+extension-manager
+```
 
 Or simply using application search bar (Window/Super button) to find it:
 <img width="1125" height="467" alt="image" src="https://github.com/user-attachments/assets/d753c910-98a4-4312-a41a-78184f277dca" />
@@ -83,10 +85,11 @@ First, clone the repository, change directory to the cloned repo, and then run t
 ```
 git clone https://github.com/vinceliuice/Graphite-gtk-theme
 cd Graphite-gtk-theme
-./install.sh
+./install.sh --color dark --size compact
 ```
+This setup uses dark theme, retains the rim, compact size, and pretty much just the classic graphite color pallette.
 
-There are also extra relevant syntaxes provided by vinceliuice (Graphite GTK Theme Creator) depending on your needs (for more, you could visit [their repository](https://github.com/vinceliuice/Graphite-gtk-theme)):
+There are also extra relevant syntaxes provided by vinceliuice (Graphite GTK Theme Creator) depending on your needs (for more details, you could visit [their repository](https://github.com/vinceliuice/Graphite-gtk-theme)):
 ```
 -t, --theme VARIANT...  Specify theme color variant(s) [This setup uses default]
 -c, --color VARIANT...  Specify color variant(s) [This setup uses dark]
@@ -95,13 +98,17 @@ There are also extra relevant syntaxes provided by vinceliuice (Graphite GTK The
 -h, --help              Show help [For other commands]
 ```
 
-This setup uses dark theme, retains the rim, compact size, and pretty much just the classic graphite color pallette, so the command is:
+If you wanted the default with nothing added, simply use this command instead:
 
-```./install.sh --color dark --size compact```
+```
+./install.sh
+```
 
 To apply it, head over to GNOME Tweaks through terminal:
 
-```gnome-tweaks```
+```
+gnome-tweaks
+```
 
 Or again, you can find it through your own application search bar (Window/Super Key):
 <img width="1125" height="467" alt="image" src="https://github.com/user-attachments/assets/4f361bb7-a663-481f-8311-d3511d06527d" />
