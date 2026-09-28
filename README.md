@@ -190,9 +190,13 @@ Extra note: If your fastfetch config has an ASCII art, it is usually paired with
 # Important Credits
 
 [Wallpaper Art by Paroro](https://x.com/Parorou/status/2051685210408812648) (+ edits by me)
+
 [Graphite GTK Theme by vinceliuice](https://github.com/vinceliuice/Graphite-gtk-theme)
+
 [Greystone Icon Theme by Storm Rosenaa](https://codeberg.org/StormRosenaa/GreyStone)
+
 [Rastaban Conky Theme by CLOSEBOX73X](https://www.gnome-look.org/p/1835282)
+
 
 **Tested Distros:**
 - Debian GNU/Linux (Sid)
