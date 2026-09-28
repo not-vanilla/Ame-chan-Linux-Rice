@@ -189,6 +189,6 @@ Extra note: If your fastfetch config has an ASCII art, it is usually paired with
 [Greystone Icon Theme by Storm Rosenaa](https://codeberg.org/StormRosenaa/GreyStone)
 [Rastaban Conky Theme by CLOSEBOX73X](https://www.gnome-look.org/p/1835282)
 
-**Tested Distros:``
+**Tested Distros:**
 - Debian GNU/Linux (Sid)
 - Ubuntu 26.04
