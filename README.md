@@ -60,6 +60,7 @@ Arch Linux:
 sudo pacman -Syu --needed gnome-tweaks extension-manager gnome-shell-extensions sassc gnome-themes-extra gtk-engine-murrine git
 ```
 
+
 **2. Installing Extensions**
 
 After installing gnome-extension and Extensions Manager, you can either open it using terminal:
@@ -78,6 +79,7 @@ After opening the software, head to "Browse" section to search for the required 
 Don't forget to enable the extensions after you've installed them! Configure them through the manager to your needs!
 
 <img width="725" height="464" alt="image" src="https://github.com/user-attachments/assets/768383bf-5bdd-404c-a212-86b7280894ee" />
+
 
 **3. Installing and Applying GTK Theme**
 
@@ -118,6 +120,7 @@ Or again, you can find it through your own application search bar (Window/Super 
 Then head to appearance section, choose and then apply the theme:
 <img width="965" height="565" alt="image" src="https://github.com/user-attachments/assets/202db538-2f16-43de-95e5-611e519596f9" />
 
+
 **4. Installing and Applying Icon Theme**
 
 Head over to the [GreyStone repository](https://codeberg.org/StormRosenaa/GreyStone) and install the tar.gz (you can choose either circle or classic)
@@ -127,6 +130,7 @@ Extract the tar.gz file on your file manager and copy the folder to move into ``
 <img width="673" height="397" alt="image" src="https://github.com/user-attachments/assets/7e521762-9a48-4d40-ab51-a401e97828a4" />
 
 <img width="961" height="616" alt="image" src="https://github.com/user-attachments/assets/2379fc50-2bcf-4981-92d8-1cef089c936f" />
+
 
 **5. Installing and Applying Conky Theme**
 
@@ -146,6 +150,7 @@ You can also enable autostart app for it, so it can automatically open every boo
 ```
 sh -c "sleep 5 && conky -c ~/.config/conky/Rastaban/Rastaban.conf"
 ```
+
 
 **6. Fastfetch Configuration (Optional)**
 
