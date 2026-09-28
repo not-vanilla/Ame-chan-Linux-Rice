@@ -149,6 +149,29 @@ sh -c "sleep 5 && conky -c ~/.config/conky/Rastaban/Rastaban.conf"
 
 **6. Fastfetch Configuration (Optional)**
 
+First, you'll need to install fastfetch in your system.
+
+Debian:
+
+```
+sudo apt update
+sudo apt install fastfetch
+```
+
+Fedora / Red Hat:
+
+```
+sudo dnf install fastfetch
+```
+
+Arch Linux:
+
+```
+sudo pacman -S fastfetch
+```
+
+You can also use neofetch, but the config file used for fastfetch is incompatible with neofetch.
+
 To customize your fastfetch, you can head find some custom configurations on [the fastfetch github topic](https://github.com/topics/fastfetch?l=css&o=asc&s=stars) or you can also use the setup I provided in the repository.
 
 To apply the downloaded theme, you can head over to ```~/.config/fastfetch/``` and open the ```config.jsonc``` to paste the content from your downloaded config.jsonc file.
@@ -156,3 +179,16 @@ To apply the downloaded theme, you can head over to ```~/.config/fastfetch/``` a
 Extra note: If your fastfetch config has an ASCII art, it is usually paired with a secondary file with no extension that contains the ASCII art in that specific theme.
 
 <img width="282" height="150" alt="image" src="https://github.com/user-attachments/assets/15ea8f04-6f24-44f2-8bae-d7e403f1645a" />
+
+---
+
+# Important Credits
+
+[Wallpaper Art by Paroro](https://x.com/Parorou/status/2051685210408812648) (+ edits by me)
+[Graphite GTK Theme by vinceliuice](https://github.com/vinceliuice/Graphite-gtk-theme)
+[Greystone Icon Theme by Storm Rosenaa](https://codeberg.org/StormRosenaa/GreyStone)
+[Rastaban Conky Theme by CLOSEBOX73X](https://www.gnome-look.org/p/1835282)
+
+**Tested Distros:``
+- Debian GNU/Linux (Sid)
+- Ubuntu 26.04
