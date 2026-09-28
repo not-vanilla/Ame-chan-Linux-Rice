@@ -9,7 +9,7 @@
 > This setup is primarily tested only for GNOME 50.5. Extension compatibility may vary across GNOME versions and distributions, but they'll be pretty similar regardless.
 
 **Showcase:**
-<img width="1920" height="1080" alt="Desktop Showcase" src="https://github.com/user-attachments/assets/2f257ef3-8ece-4104-b29b-2a6fe6b54e0b" />
+<img width="1920" height="1080" alt="Desktop" src="https://github.com/user-attachments/assets/de98667d-f526-4092-b19b-6c543bad0aa4" />
 
 ---
 
@@ -72,9 +72,11 @@ Or simply using application search bar (Window/Super button) to find it:
 <img width="1125" height="467" alt="image" src="https://github.com/user-attachments/assets/d753c910-98a4-4312-a41a-78184f277dca" />
 
 After opening the software, head to "Browse" section to search for the required Extensions (as listed above)
+
 <img width="775" height="475" alt="image" src="https://github.com/user-attachments/assets/688fdc27-c3c6-4cbc-b9c3-74e47ef75ee2" />
 
 Don't forget to enable the extensions after you've installed them! Configure them through the manager to your needs!
+
 <img width="725" height="464" alt="image" src="https://github.com/user-attachments/assets/768383bf-5bdd-404c-a212-86b7280894ee" />
 
 **3. Installing and Applying GTK Theme**
@@ -134,5 +136,23 @@ In this setup, I am using the [Rastaban theme by CLOSEBOX73X](https://www.gnome-
 
 To apply the theme this setup is using, you can just use the following command:
 ```
-conky -c ~/.config/conky/Rastaban/Rastaban.conf
+conky -c ~/.config/conky/Rastaban/Rastaban.conf & disown
 ```
+
+To configure your conky theme, like its colors and stuff, you can open the .conf file on any text editor of your choice. You can simply install and use my setup from the repo though, it should have comments on which section to edit and what each section does. Hopefully that helps!
+
+You can also enable autostart app for it, so it can automatically open every boot by copying the command for it. But because conky tends to bug when it is executed immediately after booting, it's best to add a delay before the conky initializes itself:
+
+```
+sh -c "sleep 5 && conky -c ~/.config/conky/Rastaban/Rastaban.conf"
+```
+
+**6. Fastfetch Configuration (Optional)**
+
+To customize your fastfetch, you can head find some custom configurations on [the fastfetch github topic](https://github.com/topics/fastfetch?l=css&o=asc&s=stars) or you can also use the setup I provided in the repository.
+
+To apply the downloaded theme, you can head over to ```~/.config/fastfetch/``` and open the ```config.jsonc``` to paste the content from your downloaded config.jsonc file.
+
+Extra note: If your fastfetch config has an ASCII art, it is usually paired with a secondary file with no extension that contains the ASCII art in that specific theme.
+
+<img width="282" height="150" alt="image" src="https://github.com/user-attachments/assets/15ea8f04-6f24-44f2-8bae-d7e403f1645a" />
