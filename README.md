@@ -34,7 +34,7 @@ There are a couple of requirements needed in order to make this Linux Ricing exa
 **3. GTK Theme and Conky Theme:**
   - [Graphite GTK Theme ](https://github.com/vinceliuice/Graphite-gtk-theme)
   - [Greystone Icon Theme](https://codeberg.org/StormRosenaa/GreyStone)
-  - [Rastaban Conky Theme](https://www.gnome-look.org/p/1835282)
+  - [Rastaban Conky Theme](https://www.gnome-look.org/p/1835282) (Already provided in the .config file)
 
 ---
 
